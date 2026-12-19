@@ -9,18 +9,16 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
-    public function up(): void
+    public function up()
     {
         Schema::create('kategori', function (Blueprint $table) {
-            $table->id();
+            $table->char('kd_kategori', 5)->primary();
+            $table->string('nama_kategori', 100);
             $table->timestamps();
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
-    public function down(): void
+    public function down()
     {
         Schema::dropIfExists('kategori');
     }
