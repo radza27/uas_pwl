@@ -14,4 +14,10 @@ class Buku extends Model
     public $incrementing = false;
     protected $keyType = 'string';
 
+    protected $fillable = [
+        'kd_buku',
+        'judul_buku',
+        'tahun_terbit',
+        'kd_kategori',
+    ];
 }
